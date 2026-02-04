@@ -24,7 +24,7 @@ A modern, responsive chat widget built with React, TypeScript, and Tailwind CSS.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/DivanshiJain2005/Chatbot-Widget.git
+   git clone https://github.com/DivanshiJain2005/chatbot.git
    cd chatbot-widget
    ```
 
@@ -87,3 +87,4 @@ src/
 ## License
 
 This project is licensed under the MIT License.
+
